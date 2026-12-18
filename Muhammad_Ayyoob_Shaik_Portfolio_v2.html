@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Ayyoob Shaik | Full Stack Python Developer · AI &amp; Automation</title>
+<meta name="description" content="Portfolio of Muhammad Ayyoob Shaik: full stack developer (React, Node.js, MongoDB), Python learner moving into AI engineering and automation, and lead organizer of HackPradesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090f;--bg2:#0d1220;--card:rgba(255,255,255,.04);--bd:rgba(255,255,255,.10);--tx:#eef1fa;--mu:#9aa6c4;--a:#8b5cf6;--b:#22d3ee;--ok:#34d399;
+--head:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[data-theme=light]{--bg:#f6f7fb;--bg2:#ffffff;--card:rgba(255,255,255,.75);--bd:rgba(20,30,60,.12);--tx:#11182f;--mu:#52607f;--a:#6d3df0;--b:#0891b2;--ok:#059669}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16.5px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(520px circle at var(--x,70%) var(--y,10%),color-mix(in srgb,var(--a) 22%,transparent),transparent 70%)}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+nav.bar{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--bd)}
+nav.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo{font:700 1.1rem var(--head);text-decoration:none}
+.logo i{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center}
+.links a{text-decoration:none;color:var(--mu);font-size:.93rem}.links a:hover{color:var(--tx)}
+.tg{background:var(--card);border:1px solid var(--bd);color:var(--tx);border-radius:99px;padding:6px 14px;cursor:pointer;font:inherit;font-size:.88rem}
+.hero{padding:84px 0 40px;position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:6px 14px;font-size:.9rem;color:var(--mu)}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 var(--ok);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+h1{font:700 clamp(2.6rem,8vw,5.4rem)/1.02 var(--head);letter-spacing:-.035em;margin:22px 0 14px}
+.grad{background:linear-gradient(95deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.type{font:500 clamp(1.2rem,3.4vw,1.8rem) var(--head);min-height:1.5em;color:var(--tx)}
+.type:after{content:"|";margin-left:3px;color:var(--b);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mu);max-width:58ch;margin:16px 0 28px;font-size:1.08rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:1px solid var(--bd);background:var(--card);border-radius:12px;padding:13px 22px;text-decoration:none;font-weight:600;cursor:pointer;font:600 1rem var(--body);color:var(--tx);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--b)}
+.btn.p{background:linear-gradient(95deg,var(--a),var(--b));border:0;color:#fff}
+.marq{overflow:hidden;border-block:1px solid var(--bd);margin:34px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:34px;width:max-content;padding:16px 0;animation:mv 28s linear infinite;font:500 1.05rem var(--head);color:var(--mu)}
+.track span:before{content:"✦";color:var(--a);margin-right:34px}@keyframes mv{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--bd)}
+.stat b{display:block;font:700 2.3rem/1 var(--head)}.stat span{color:var(--mu);font-size:.9rem}
+section{padding:70px 0 0}
+h2{font:700 clamp(1.8rem,4.5vw,2.6rem)/1.1 var(--head);letter-spacing:-.02em;margin:0 0 8px}
+.sub{color:var(--mu);margin:0 0 30px;max-width:56ch}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.card{position:relative;padding:24px;border-radius:20px;background:var(--card);border:1px solid var(--bd);overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--b) 55%,var(--bd))}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--a) 20%,transparent),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover:before{opacity:1}
+.card>*{position:relative}
+.c6{grid-column:span 6}.c4{grid-column:span 4}.c3{grid-column:span 3}.c2{grid-column:span 2}
+h3{font:700 1.3rem/1.2 var(--head);margin:0 0 8px}
+.card p{margin:0 0 10px;color:var(--mu)}.card p:last-child{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.tag{font-size:.82rem;padding:4px 11px;border-radius:99px;border:1px solid var(--bd);background:color-mix(in srgb,var(--a) 10%,transparent);color:var(--tx)}
+.badge{display:inline-block;font-size:.8rem;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok);margin-bottom:12px}
+.road{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.road span{padding:8px 14px;border-radius:10px;border:1px dashed var(--bd);font-size:.92rem}.road i{color:var(--b);font-style:normal}
+.ctc{text-align:center;padding:44px 24px}
+.mail{display:inline-block;font:700 clamp(1.3rem,4.6vw,2.4rem) var(--head);text-decoration:none;word-break:break-all;margin:10px 0 22px}
+footer{margin-top:80px;padding:26px 0 44px;border-top:1px solid var(--bd);color:var(--mu);font-size:.9rem;text-align:center}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:780px){.stats{grid-template-columns:repeat(2,1fr)}.c4,.c3,.c2{grid-column:span 6}.hero{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track,.pill b,.type:after{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="glow" id="glow"></div>
+<nav class="bar"><div class="wrap">
+  <a class="logo" href="#top">Ayyoob<i>.dev</i></a>
+  <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#lead">Leadership</a><a href="#contact">Contact</a><button class="tg" id="tg" aria-label="Switch light or dark theme">Light mode</button></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="blob" style="width:340px;height:340px;background:var(--a);top:-60px;right:-80px"></div>
+  <div class="blob" style="width:260px;height:260px;background:var(--b);top:220px;left:-100px"></div>
+  <span class="pill"><b></b>Open to internships and entry-level roles</span>
+  <h1>Hi, I'm <span class="grad">Muhammad Ayyoob Shaik</span></h1>
+  <div class="type" id="type" aria-live="off"></div>
+  <p class="lead">CSE student at RVIT. I build full stack apps with React, Node.js and MongoDB, and I am growing into Python, AI engineering and automation. I also lead teams as the lead organizer of the HackPradesh hackathon.</p>
+  <div class="btns"><a class="btn p" href="#projects">View my work</a><a class="btn" href="#contact">Contact me</a></div>
+</div></header>
+
+<main>
+<div class="wrap">
+  <div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+  <div class="stats rv">
+    <div class="stat"><b data-n="8.41" data-d="2">0</b><span>CGPA out of 10</span></div>
+    <div class="stat"><b data-n="3">0</b><span>Projects built</span></div>
+    <div class="stat"><b data-n="5">0</b><span>Team members in CSP</span></div>
+    <div class="stat"><b data-n="1">0</b><span>Hackathon led as organizer</span></div>
+  </div>
+
+  <section id="about"><h2 class="rv">About me</h2><p class="sub rv">A builder who learns by shipping.</p>
+    <div class="bento">
+      <div class="card c4 rv"><h3>Who I am</h3><p>I am a B.Tech Computer Science student at RV Institute of Technology. I enjoy turning ideas into working web apps and I am learning Python every day so I can automate real work with AI.</p><p>I like clear architecture, clean interfaces and teams that get things done.</p></div>
+      <div class="card c2 rv"><h3>Based in</h3><p>Ponnur, Andhra Pradesh, India</p><h3 style="margin-top:14px">Studying</h3><p>B.Tech CSE, 2024 to 2028</p></div>
+      <div class="card c6 rv"><h3>Where I am heading</h3><p>My learning path from web developer to AI and automation developer:</p>
+        <div class="road"><span>Full stack web</span><i>→</i><span>Python backends</span><i>→</i><span>AI APIs</span><i>→</i><span>Workflow automation</span></div></div>
+    </div>
+  </section>
+
+  <section id="projects"><h2 class="rv">Projects</h2><p class="sub rv">Real things I have designed and built.</p>
+    <div class="bento">
+      <article class="card c3 rv"><h3>TrackX</h3><p>Multi-vehicle GPS tracking and fleet management system. Track many vehicles from one dashboard.</p><p>Built in phases, architecture first, then design, then code.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div></article>
+      <article class="card c3 rv"><span class="badge">In progress</span><h3>HoneyNest</h3><p>An online store for natural honey with a responsive, modern storefront.</p><p>Frontend designed; backend on Express and MongoDB is being built.</p><div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">Express.js</span><span class="tag">MongoDB</span></div></article>
+      <article class="card c4 rv"><h3>Internet Facilities in Government Schools</h3><p>Community Service Project at RVIT. A 5-member team studied internet access in government schools and documented the findings with photographs in a detailed report.</p><div class="tags"><span class="tag">Research</span><span class="tag">Teamwork</span><span class="tag">Report writing</span></div></article>
+      <article class="card c2 rv"><h3>First Semester</h3><p>Short film and RVIT logo reveal video I edited.</p><div class="tags"><span class="tag">Video editing</span></div></article>
+    </div>
+  </section>
+
+  <section id="skills"><h2 class="rv">Skills</h2><p class="sub rv">What I work with, and what I am learning.</p>
+    <div class="bento">
+      <div class="card c3 rv"><h3>Full stack</h3><div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Git and GitHub</span></div></div>
+      <div class="card c3 rv"><h3>Learning now</h3><p>Python fundamentals through a day-by-day plan, plus machine learning, AI APIs and workflow automation.</p><div class="tags"><span class="tag">Python</span><span class="tag">AI and ML</span><span class="tag">Automation</span></div></div>
+      <div class="card c6 rv"><h3>People skills</h3><div class="tags" style="margin-top:6px"><span class="tag">Team management</span><span class="tag">Leadership</span><span class="tag">Event organization</span><span class="tag">Communication</span><span class="tag">Problem solving</span></div></div>
+    </div>
+  </section>
+
+  <section id="lead"><h2 class="rv">Leadership</h2><p class="sub rv">Leading people, not just code.</p>
+    <div class="card c6 rv"><span class="badge">Lead organizer</span><h3>HackPradesh Hackathon</h3><p>I am the lead organizer of the complete HackPradesh hackathon. I led, managed and coordinated the organizing team to plan and run the event.</p></div>
+  </section>
+
+  <section id="contact"><div class="card ctc rv"><h2>Let's build something together</h2><p class="sub" style="margin-inline:auto">Looking for an internship or entry-level Full Stack or AI/ML role. Email is the fastest way to reach me.</p>
+    <a class="mail grad" href="mailto:shaikmuhammadayyoob@gmail.com">shaikmuhammadayyoob@gmail.com</a>
+    <div class="btns" style="justify-content:center"><button class="btn p" id="cp">Copy email</button><a class="btn" href="https://github.com/shaikmuhammadayyoob-ux" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/muhammad-ayyoob-shaik-377b02353" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="tel:+919494584437">Call +91 9494584437</a></div></div></section>
+</div>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Muhammad Ayyoob Shaik · Ponnur, Andhra Pradesh, India</div></footer>
+
+<script>
+(function(){
+var d=document,root=d.documentElement,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+// theme
+var tg=d.getElementById("tg");
+function setT(t){root.setAttribute("data-theme",t);tg.textContent=t==="dark"?"Light mode":"Dark mode"}
+var saved=null;try{saved=localStorage.getItem("theme")}catch(e){}
+setT(saved||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+tg.onclick=function(){var t=root.getAttribute("data-theme")==="dark"?"light":"dark";setT(t);try{localStorage.setItem("theme",t)}catch(e){}};
+// marquee
+var skills=["React","Vite","Tailwind CSS","Node.js","Express.js","MongoDB","JavaScript","Python","HTML","CSS","Git","GitHub"];
+var h=skills.map(function(s){return"<span>"+s+"</span>"}).join("");d.getElementById("track").innerHTML=h+h;
+// typing
+var roles=["Full Stack Developer","Python Developer","AI and Automation Builder","Hackathon Lead Organizer"],el=d.getElementById("type"),ri=0,ci=0,del=false;
+if(reduce){el.textContent=roles.join(" · ")}else{(function tick(){var r=roles[ri];ci+=del?-1:1;el.textContent=r.slice(0,ci);var w=del?35:75;
+if(!del&&ci===r.length){del=true;w=1400}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;w=350}setTimeout(tick,w)})()}
+// reveal + counters
+function count(e){var n=parseFloat(e.dataset.n),dp=+e.dataset.d||0;if(reduce){e.textContent=n.toFixed(dp);return}
+var t0=null;(function f(t){t0=t0||t;var p=Math.min((t-t0)/1200,1);e.textContent=(n*(1-Math.pow(1-p,3))).toFixed(dp);if(p<1)requestAnimationFrame(f)})(performance.now())}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");x.target.querySelectorAll("[data-n]").forEach(count);io.unobserve(x.target)}})},{threshold:.15});
+d.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+// spotlight
+d.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+if(!reduce&&matchMedia("(pointer:fine)").matches){addEventListener("pointermove",function(e){var g=d.getElementById("glow");g.style.setProperty("--x",e.clientX+"px");g.style.setProperty("--y",e.clientY+"px")})}
+// copy email
+var cp=d.getElementById("cp");cp.onclick=function(){var m="shaikmuhammadayyoob@gmail.com";
+(navigator.clipboard?navigator.clipboard.writeText(m):Promise.reject()).then(function(){cp.textContent="Copied!"},function(){cp.textContent="Press Ctrl+C on the email above"});
+setTimeout(function(){cp.textContent="Copy email"},2200)};
+d.getElementById("yr").textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
